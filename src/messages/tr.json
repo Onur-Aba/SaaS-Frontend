@@ -1,0 +1,71 @@
+{
+  "Common": {
+    "login": "Giriş Yap",
+    "register": "Ücretsiz Başla",
+    "dashboard": "Panele Git",
+    "developedBy": "onur aba tarafından geliştirildi",
+    "logout": "Çıkış Yap"
+  },
+  "HomePage": {
+    "heroTitle1": "Geleceğin",
+    "heroTitle2": "SaaS Platformu",
+    "heroSubtitle": "Çoklu kiracı mimarisi, gelişmiş rol yönetimi ve üst düzey güvenlik ile işinizi saniyeler içinde ölçeklendirin.",
+    "featuresTitle": "Neden Bizi Seçmelisiniz?",
+    "feature1Title": "Gelişmiş Çalışma Alanları",
+    "feature1Desc": "Farklı organizasyonları ve ekipleri (Multi-Tenant) tek bir çatı altında, tamamen izole şekilde yönetin.",
+    "feature2Title": "Çift Eksenli Yetkilendirme",
+    "feature2Desc": "Sadece rütbeye değil, mesleğe (Departman) göre de özelleştirilebilen yeni nesil RBAC+ sistemi.",
+    "feature3Title": "Üst Düzey Güvenlik",
+    "feature3Desc": "İki aşamalı doğrulama (2FA), gelişmiş oturum yönetimi ve çalınmış token tespiti ile tam koruma."
+  },
+  "Auth": {
+    "loginTitle": "Hesabınıza Giriş Yapın",
+    "loginSubtitle": "Çalışma alanınıza erişmek için bilgilerinizi girin.",
+    "registerTitle": "Yeni Hesap Oluştur",
+    "registerSubtitle": "Ücretsiz hesabınızı saniyeler içinde oluşturun.",
+    "identifierLabel": "E-posta veya Kullanıcı Adı",
+    "emailLabel": "E-posta Adresi",
+    "firstNameLabel": "Adınız",
+    "lastNameLabel": "Soyadınız",
+    "passwordLabel": "Şifre",
+    "submitLogin": "Giriş Yap",
+    "submitRegister": "Kayıt Ol",
+    "noAccount": "Hesabınız yok mu?",
+    "haveAccount": "Zaten bir hesabınız var mı?",
+    "loading": "İşleniyor...",
+    "securityCheck": "Güvenlik doğrulaması yapılıyor...",
+    "firstNamePlaceholder": "Örn: Ahmet",
+    "lastNamePlaceholder": "Örn: Yılmaz",
+    "emailPlaceholder": "ornek@sirket.com",
+    "passwordPlaceholder": "Güçlü bir şifre belirleyin",
+    "passwordReqMinLength": "En az 8 karakter",
+    "passwordReqUppercase": "En az 1 büyük harf",
+    "passwordReqLowercase": "En az 1 küçük harf",
+    "passwordReqNumber": "En az 1 rakam",
+    "identifierPlaceholder": "ornek@sirket.com veya kullanıcıadı",
+    "loginPasswordPlaceholder": "Şifrenizi girin"
+  },
+  "VerifyEmail": {
+    "title": "E-posta Doğrulama",
+    "verifying": "E-posta adresiniz doğrulanıyor, lütfen bekleyin...",
+    "success": "E-posta adresiniz başarıyla doğrulandı!",
+    "error": "Doğrulama başarısız oldu veya bağlantı süresi doldu.",
+    "noToken": "Geçersiz doğrulama bağlantısı. Link eksik veya hatalı.",
+    "goToLogin": "Giriş Sayfasına Git"
+  },
+  "Dashboard": {
+  "planInfo": "Plan Bilgileri",
+  "currentPlan": "Mevcut Planınız",
+  "tenantLimit": "Şirket Kurma Limiti",
+  "limitReached": "Şirket kurma limitine ulaştınız. Yeni şirket açmak için planınızı yükseltin.",
+  "createTenant": "Yeni Şirket Kur",
+  "sessions": "Aktif Oturumlar",
+  "logoutAll": "Tüm Oturumlardan Çıkış Yap",
+  "logoutConfirmTitle": "Emin misiniz?",
+  "logoutConfirmDesc": "Bu işlem mevcut oturumunuz dahil tüm cihazlardaki girişlerinizi sonlandıracaktır.",
+  "cancel": "Vazgeç",
+  "confirm": "Evet, Tümünden Çık",
+  "device": "Cihaz",
+  "lastActive": "Son Görülme"
+}
+}

@@ -1,0 +1,71 @@
+{
+  "Common": {
+    "login": "Sign In",
+    "register": "Start for Free",
+    "dashboard": "Go to Dashboard",
+    "developedBy": "developed by onur aba",
+    "logout": "Logout"
+  },
+  "HomePage": {
+    "heroTitle1": "The SaaS Platform of",
+    "heroTitle2": "the Future",
+    "heroSubtitle": "Scale your business in seconds with multi-tenant architecture, advanced role management, and top-tier security.",
+    "featuresTitle": "Why Choose Us?",
+    "feature1Title": "Advanced Workspaces",
+    "feature1Desc": "Manage different organizations and teams (Multi-Tenant) under one roof in complete isolation.",
+    "feature2Title": "Dual-Axis Authorization",
+    "feature2Desc": "Next-generation RBAC+ system that can be customized not only by rank but also by profession (Department).",
+    "feature3Title": "Top-Tier Security",
+    "feature3Desc": "Full protection with two-factor authentication (2FA), advanced session management, and stolen token detection."
+  },
+  "Auth": {
+    "loginTitle": "Sign In to Your Account",
+    "loginSubtitle": "Enter your details to access your workspace.",
+    "registerTitle": "Create a New Account",
+    "registerSubtitle": "Create your free account in seconds.",
+    "identifierLabel": "Email or Username",
+    "emailLabel": "Email Address",
+    "firstNameLabel": "First Name",
+    "lastNameLabel": "Last Name",
+    "passwordLabel": "Password",
+    "submitLogin": "Sign In",
+    "submitRegister": "Sign Up",
+    "noAccount": "Don't have an account?",
+    "haveAccount": "Already have an account?",
+    "loading": "Processing...",
+    "securityCheck": "Performing security check...",
+    "firstNamePlaceholder": "e.g. John",
+    "lastNamePlaceholder": "e.g. Doe",
+    "emailPlaceholder": "example@company.com",
+    "passwordPlaceholder": "Choose a strong password",
+    "passwordReqMinLength": "At least 8 characters",
+    "passwordReqUppercase": "At least 1 uppercase letter",
+    "passwordReqLowercase": "At least 1 lowercase letter",
+    "passwordReqNumber": "At least 1 number",
+    "identifierPlaceholder": "example@company.com or username",
+    "loginPasswordPlaceholder": "Enter your password"
+  },
+  "VerifyEmail": {
+    "title": "Email Verification",
+    "verifying": "Verifying your email address, please wait...",
+    "success": "Your email address has been successfully verified!",
+    "error": "Verification failed or the link has expired.",
+    "noToken": "Invalid verification link. Token is missing.",
+    "goToLogin": "Go to Login Page"
+  },
+"Dashboard": {
+  "planInfo": "Plan Information",
+  "currentPlan": "Your Current Plan",
+  "tenantLimit": "Company Creation Limit",
+  "limitReached": "You have reached your company creation limit. Upgrade your plan to create a new company.",
+  "createTenant": "Create New Company",
+  "sessions": "Active Sessions",
+  "logoutAll": "Logout from All Sessions",
+  "logoutConfirmTitle": "Are you sure?",
+  "logoutConfirmDesc": "This action will terminate all your sessions on all devices, including your current one.",
+  "cancel": "Cancel",
+  "confirm": "Yes, Logout All",
+  "device": "Device",
+  "lastActive": "Last Active"
+}
+}
